@@ -1,16 +1,11 @@
 {
   "asset": "SMAXOF1",
   "currency": "XAF",
-  "current_price_xaf": 7404.3,
-  "previous_price_xaf": 7487.43,
-  "change_pct": -1.1103,
-  "updated_at": "2026-12-06T08:54:02+00:00",
+  "current_price_xaf": 7354.18,
+  "previous_price_xaf": 7404.3,
+  "change_pct": -0.6769,
+  "updated_at": "2026-12-06T17:54:35+00:00",
   "history": [
-    {
-      "timestamp": "2026-09-18T08:29:05+00:00",
-      "price_xaf": 726.02,
-      "change_pct": 0.9346
-    },
     {
       "timestamp": "2026-09-18T09:27:55+00:00",
       "price_xaf": 730.68,
@@ -3605,6 +3600,11 @@
       "timestamp": "2026-12-06T08:54:02+00:00",
       "price_xaf": 7404.3,
       "change_pct": -1.1103
+    },
+    {
+      "timestamp": "2026-12-06T17:54:35+00:00",
+      "price_xaf": 7354.18,
+      "change_pct": -0.6769
     }
   ],
   "transparency": {
@@ -3632,6 +3632,6 @@
     "year_1_net_profit_xaf": 95822043.0,
     "year_1_roi_pct": 58.4357,
     "audit_pass": true,
-    "updated_at": "2026-12-06T08:54:02+00:00"
+    "updated_at": "2026-12-06T17:54:35+00:00"
   }
 }
